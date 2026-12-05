@@ -28,6 +28,13 @@ models with isotonic calibration, a 2026/27-rules squad/transfer/captain optimiz
 Mac/Linux: `pip install -r requirements.txt`, `python cli.py setup`,
 `python cli.py serve`.
 
+## Season backtest
+
+`backtest/` holds a rebuild of the model (the original `src/fpl/` package was
+lost before upload) and a simulator that replays 2026-27 as if every
+decision followed the model. See `backtest/README.md` for how to run it and
+the GW1-13 results.
+
 ## Projections, honestly calibrated
 Live xPts = per-position-isotonic-calibrated poisson+hurdle blend, certainty-
 blended with the component model (xMins/90 x learned pts/90), soft-capped at

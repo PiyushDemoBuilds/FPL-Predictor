@@ -1,0 +1,40 @@
+scenario,gw,pts,hits,net,total,captain,cap_pts,chip,transfers,ins,outs,xi_xpts,bank,ft_next,squad_value,mode
+C,1,31,0,31,31,B.Fernandes,2,,,,,,,,,raw
+C,2,101,0,101,132,B.Fernandes,23,,,,,,,,,raw
+C,3,46,0,46,178,Haaland,9,,,,,,,,,raw
+C,4,82,0,82,260,Palmer,5,,,,,,,,,raw
+C,5,36,0,36,296,Haaland,6,,,,,,,,,raw
+C,6,62,0,62,358,Haaland,6,,,,,,,,,raw
+C,7,64,0,64,422,Haaland,13,,,,,,,,,raw
+C,8,46,0,46,468,Haaland,8,,,,,,,,,raw
+C,9,52,0,52,520,Haaland,2,,,,,,,,,raw
+C,10,69,0,69,589,Raya,6,,,,,,,,,raw
+C,11,35,0,35,624,Haaland,2,,,,,,,,,raw
+C,12,54,0,54,678,Calvert-Lewin,7,,,,,,,,,raw
+C,13,51,0,51,729,Palmer,2,,,,,,,,,raw
+A,1,31,0,31,31,B.Fernandes,2,,0.0,,,44.3,0.0,1.0,1000.0,raw
+A,2,97,0,97,128,B.Fernandes,23,wildcard,14.0,"Havertz, Tavernier, Collins, Kayode, De Cuyper, Palmer, João Pedro, Pickford, Tarkowski, Leno, McBurnie, Szoboszlai, Guéhi, Mbeumo","Raya, Gabriel, Davis, Diop, van Ewijk, Rice, Ndiaye, Calvert-Lewin, Thiago, Haaland, Kinsky, Pedro Porro, Yates, Hughes",56.8,2.0,1.0,998.0,raw
+A,3,52,0,52,180,Saka,2,,1.0,Saka,Palmer,65.1,2.0,1.0,1000.0,raw
+A,4,79,8,71,251,Palmer,5,,3.0,"Gabriel, Palmer, Gibbs-White","Collins, B.Fernandes, Mbeumo",64.0,0.0,1.0,1002.0,raw
+A,5,49,0,49,300,Gibbs-White,2,,1.0,Barnes,Szoboszlai,62.2,10.0,1.0,998.0,raw
+A,6,34,0,34,334,Gabriel,2,,1.0,Van Hecke,Kayode,60.4,7.0,1.0,1004.0,raw
+A,7,44,0,44,378,Cherki,0,,1.0,Cherki,Gibbs-White,54.2,7.0,1.0,1004.0,raw
+A,8,71,0,71,449,Gabriel,17,,1.0,Rogers,Cherki,55.0,6.0,1.0,1009.0,raw
+A,9,68,8,60,509,Haaland,2,,3.0,"Rayan, Iwobi, Haaland","Saka, Palmer, João Pedro",63.6,0.0,1.0,1015.0,raw
+A,10,45,0,45,554,Gabriel,8,,1.0,Hill,Guéhi,62.3,4.0,1.0,1015.0,raw
+A,11,41,0,41,595,Haaland,2,,1.0,N.Jackson,Havertz,61.0,6.0,1.0,1016.0,raw
+A,12,50,4,46,641,Gabriel,1,,2.0,"Muharemović, Wirtz","Tavernier, Tarkowski",55.6,4.0,1.0,1018.0,raw
+A,13,75,0,75,716,Barnes,15,,1.0,Calvert-Lewin,N.Jackson,59.9,15.0,1.0,1010.0,raw
+B,1,30,0,30,30,B.Fernandes,2,,0.0,,,59.6,5.0,1.0,995.0,raw
+B,2,97,0,97,127,B.Fernandes,23,wildcard,8.0,"Havertz, Tavernier, Kayode, De Cuyper, Palmer, McBurnie, Szoboszlai, Guéhi","Watkins, Van Hecke, Garner, Calvert-Lewin, Gibbs-White, Senesi, Pedro Porro, E.Le Fée",56.8,2.0,1.0,998.0,raw
+B,3,52,0,52,179,Saka,2,,1.0,Saka,Palmer,65.1,2.0,1.0,1000.0,raw
+B,4,79,8,71,250,Palmer,5,,3.0,"Gabriel, Palmer, Gibbs-White","Collins, B.Fernandes, Mbeumo",64.0,0.0,1.0,1002.0,raw
+B,5,49,0,49,299,Gibbs-White,2,,1.0,Barnes,Szoboszlai,62.2,10.0,1.0,998.0,raw
+B,6,34,0,34,333,Gabriel,2,,1.0,Van Hecke,Kayode,60.4,7.0,1.0,1004.0,raw
+B,7,44,0,44,377,Cherki,0,,1.0,Cherki,Gibbs-White,54.2,7.0,1.0,1004.0,raw
+B,8,71,0,71,448,Gabriel,17,,1.0,Rogers,Cherki,55.0,6.0,1.0,1009.0,raw
+B,9,71,8,63,511,Haaland,2,,3.0,"Rayan, Rudoni, Haaland","Saka, Palmer, João Pedro",63.9,4.0,1.0,1010.0,raw
+B,10,46,0,46,557,Gabriel,8,,1.0,Virgil,Guéhi,61.8,0.0,1.0,1018.0,raw
+B,11,59,0,59,616,Haaland,2,,1.0,Hill,Tarkowski,62.4,5.0,1.0,1015.0,raw
+B,12,59,0,59,675,Gabriel,1,,1.0,Wirtz,Rogers,55.5,11.0,1.0,1012.0,raw
+B,13,81,0,81,756,Barnes,15,,1.0,McAtee,Rayan,62.1,19.0,1.0,1010.0,raw
