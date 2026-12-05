@@ -4,6 +4,6 @@ xgboost>=2.0
 scikit-learn>=1.4
 scipy>=1.11
 pyarrow>=14.0
-pulp>=2.7
+pulp>=2.7,<3
 streamlit>=1.40
 plotly>=5.24

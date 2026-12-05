@@ -1,0 +1,40 @@
+scenario,gw,pts,hits,net,total,captain,cap_pts,chip,transfers,ins,outs,xi_xpts,bank,ft_next,squad_value,mode
+C,1,31,0,31,31,B.Fernandes,2,,,,,,,,,blend
+C,2,101,0,101,132,B.Fernandes,23,,,,,,,,,blend
+C,3,40,0,40,172,Haaland,9,,,,,,,,,blend
+C,4,95,0,95,267,Haaland,9,,,,,,,,,blend
+C,5,36,0,36,303,Haaland,6,,,,,,,,,blend
+C,6,62,0,62,365,Haaland,6,,,,,,,,,blend
+C,7,67,0,67,432,Haaland,13,,,,,,,,,blend
+C,8,46,0,46,478,Haaland,8,,,,,,,,,blend
+C,9,52,0,52,530,Haaland,2,,,,,,,,,blend
+C,10,69,0,69,599,Raya,6,,,,,,,,,blend
+C,11,35,0,35,634,Haaland,2,,,,,,,,,blend
+C,12,54,0,54,688,Calvert-Lewin,7,,,,,,,,,blend
+C,13,51,0,51,739,Palmer,2,,,,,,,,,blend
+A,1,31,0,31,31,B.Fernandes,2,,0.0,,,44.0,0.0,1.0,1000.0,blend
+A,2,79,0,79,110,Isak,8,wildcard,13.0,"Havertz, Tavernier, Kelleher, Collins, Lewis-Potter, De Cuyper, Palmer, João Pedro, Pickford, Tarkowski, O'Shea, Isak, Guéhi","Raya, Gabriel, Davis, Diop, van Ewijk, Rice, Calvert-Lewin, Thiago, Haaland, Kinsky, Pedro Porro, Yates, Hughes",52.8,3.0,1.0,997.0,blend
+A,3,56,0,56,166,Saka,2,,1.0,Saka,Palmer,60.1,3.0,1.0,999.0,blend
+A,4,81,8,73,239,João Pedro,12,,3.0,"Gabriel, Rogers, Gibbs-White","Tavernier, Collins, B.Fernandes",61.9,3.0,1.0,1000.0,blend
+A,5,57,0,57,296,Gibbs-White,2,,1.0,Barnes,Ndiaye,63.4,2.0,1.0,1007.0,blend
+A,6,45,8,37,333,Haaland,6,,3.0,"Groß, Rudoni, Haaland","Saka, Rogers, Isak",62.6,0.0,1.0,1010.0,blend
+A,7,73,8,65,398,Haaland,13,,3.0,"Raya, Van Hecke, Cherki","Kelleher, Guéhi, Gibbs-White",53.8,0.0,1.0,1013.0,blend
+A,8,63,0,63,461,Haaland,8,,1.0,Mbeumo,Cherki,57.4,0.0,1.0,1016.0,blend
+A,9,65,0,65,526,Haaland,2,,1.0,Garner,Barnes,57.4,0.0,1.0,1016.0,blend
+A,10,60,8,52,578,Gabriel,8,,3.0,"Hill, Virgil, Isak","De Cuyper, O'Shea, Haaland",93.6,35.0,1.0,977.0,blend
+A,11,64,0,64,642,Hill,14,,1.0,N.Jackson,João Pedro,72.6,39.0,1.0,976.0,blend
+A,12,49,4,45,687,Gabriel,1,,2.0,"Wirtz, Gibbs-White","Garner, Mbeumo",64.5,24.0,1.0,995.0,blend
+A,13,77,0,77,764,Barnes,15,,1.0,Barnes,Lewis-Potter,70.1,18.0,1.0,1005.0,blend
+B,1,37,0,37,37,B.Fernandes,2,,0.0,,,55.4,0.0,1.0,1000.0,blend
+B,2,110,0,110,147,B.Fernandes,23,,1.0,Havertz,Watkins,48.7,4.0,1.0,995.0,blend
+B,3,49,0,49,196,Gibbs-White,3,,1.0,Tavernier,Garner,57.7,4.0,1.0,992.0,blend
+B,4,84,0,84,280,Haaland,9,wildcard,13.0,"Gabriel, Rogers, Groß, Thomas, Thomas-Asante, Dewsbury-Hall, Egan, Szoboszlai, Isak, Haaland, Kinsky, Tzolakis, Mendy","Havertz, Tavernier, Van Hecke, Palmer, Pickford, Leno, Robinson, Calvert-Lewin, B.Fernandes, Mbeumo, Botman, Senesi, Richarlison",66.2,0.0,1.0,995.0,blend
+B,5,62,4,58,338,Haaland,6,,2.0,"Raya, Barnes","Rogers, Kinsky",68.0,1.0,1.0,998.0,blend
+B,6,51,4,47,385,Haaland,6,,2.0,"Tavernier, Van Hecke","Szoboszlai, Mendy",65.6,1.0,1.0,1004.0,blend
+B,7,71,4,67,452,Haaland,13,,2.0,"João Pedro, Cherki","Isak, Gibbs-White",54.3,14.0,1.0,992.0,blend
+B,8,71,0,71,523,Haaland,8,,1.0,Rogers,Cherki,55.8,13.0,1.0,996.0,blend
+B,9,56,0,56,579,Haaland,2,,1.0,Isak,João Pedro,60.4,0.0,1.0,1015.0,blend
+B,10,63,8,55,634,Gabriel,8,,3.0,"Hill, Thiago, Virgil","Thomas, Egan, Haaland",92.5,39.0,1.0,978.0,blend
+B,11,72,4,68,702,Hill,14,,2.0,"Evanilson, N.Jackson","Thiago, Thomas-Asante",73.9,30.0,1.0,993.0,blend
+B,12,47,4,43,745,Gabriel,1,,2.0,"Wirtz, Gibbs-White","Tavernier, Dewsbury-Hall",63.2,7.0,1.0,1017.0,blend
+B,13,70,0,70,815,Barnes,15,,1.0,Silva,Tarkowski,78.2,16.0,1.0,1012.0,blend
